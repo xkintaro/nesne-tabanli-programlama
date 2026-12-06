@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -42,7 +42,10 @@ Depoda Nesne Tabanlı Programlama dersinden 88 küçük C# projesi var. Çoğu d
 
 ## <a id="tech"></a> 🛠️ Teknolojiler
 
-`C#` · `.NET Framework` · `Windows Forms` · `Visual Studio`
+- `C#`: programlama dili
+- `.NET Framework`: çalışma ortamı ve sınıf kütüphanesi
+- `Windows Forms`: ünite uygulamalarının masaüstü arayüzleri
+- `Visual Studio`: çözümleri açma, derleme ve çalıştırma
 
 ## <a id="setup"></a> 🚀 Kurulum
 
@@ -71,10 +74,10 @@ Depoda Nesne Tabanlı Programlama dersinden 88 küçük C# projesi var. Çoğu d
 
 ## <a id="gallery"></a> 🖼️ Galeri
 
-<img src="md.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>

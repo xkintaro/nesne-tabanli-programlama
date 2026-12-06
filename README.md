@@ -9,7 +9,7 @@
   <br />
 
 <div align="center">
-  <img src="mascot.png" width="120" height="120" />
+  <img src="readme-assets/readme-logo.png" width="120" height="120" />
   <br />
   <br />
 
@@ -42,7 +42,10 @@ The first unit covers simple calculations with the basic Windows Forms controls,
 
 ## <a id="tech"></a> 🛠️ Tech
 
-`C#` · `.NET Framework` · `Windows Forms` · `Visual Studio`
+- `C#`: programming language
+- `.NET Framework`: runtime and class library
+- `Windows Forms`: desktop interfaces of the unit exercises
+- `Visual Studio`: opening, building and running the solutions
 
 ## <a id="setup"></a> 🚀 Setup
 
@@ -71,10 +74,10 @@ The first unit covers simple calculations with the basic Windows Forms controls,
 
 ## <a id="gallery"></a> 🖼️ Gallery
 
-<img src="md.jpg" />
+<img src="readme-assets/gallery/01.jpg" />
 
 #
 
 <p align="center">
-  <sub>❤️ Developed by "Mustafa TAŞAL" (kintaro)</sub>
+  <sub>❤️ Mustafa TAŞAL (kintaro)</sub>
 </p>
